@@ -1,0 +1,124 @@
+{
+  "universidad": "Universidad Continental",
+  "carrera": "Enfermería",
+  "pais": "Perú",
+  "ciclos": [
+    {
+      "numero": "01",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "Comprensión y Producción de Textos 1", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Laboratorio de Liderazgo e Innovación", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Estrategias y Herramientas Digitales para el Aprendizaje", "creditos": 4, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Fundamentos de Matemática", "creditos": 4, "prioridad": "media", "categoria": "ciencias_basicas"},
+        {"nombre": "Biología en Salud", "creditos": 3, "prioridad": "alta", "categoria": "ciencias_basicas"},
+        {"nombre": "Química en Salud", "creditos": 3, "prioridad": "alta", "categoria": "ciencias_basicas"},
+        {"nombre": "Enfermería Básica 1", "creditos": 3, "prioridad": "muy_alta", "categoria": "enfermeria"}
+      ]
+    },
+    {
+      "numero": "02",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "Comprensión y Producción de Textos 2", "creditos": 4, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Determinantes Sociales de la Salud", "creditos": 3, "prioridad": "media", "categoria": "salud_publica"},
+        {"nombre": "Enfermería Básica 2", "creditos": 6, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Nutrición y Dieto Terapia", "creditos": 3, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Anatomía y Fisiología Humana 1", "creditos": 4, "prioridad": "muy_alta", "categoria": "ciencias_basicas"},
+        {"nombre": "Electivo General 1", "creditos": 3, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "03",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "Estadística y Probabilidades", "creditos": 4, "prioridad": "media", "categoria": "transversal"},
+        {"nombre": "Laboratorio de Liderazgo e Innovación Intermedio", "creditos": 2, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Psicología Aplicada a las Ciencias de la Salud", "creditos": 3, "prioridad": "alta", "categoria": "salud_mental"},
+        {"nombre": "Enfermería en el Cuidado del Adulto 1", "creditos": 4, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Microbiología Clínica", "creditos": 3, "prioridad": "alta", "categoria": "ciencias_basicas"},
+        {"nombre": "Anatomía y Fisiología Humana 2", "creditos": 4, "prioridad": "muy_alta", "categoria": "ciencias_basicas"},
+        {"nombre": "Electivo General 2", "creditos": 3, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "04",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "English Course 1", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Farmacología General", "creditos": 3, "prioridad": "muy_alta", "categoria": "farmacia"},
+        {"nombre": "Enfermería en el Cuidado del Adulto 2", "creditos": 4, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería Materno Infantil", "creditos": 3, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Medicina Complementaria y Alternativa", "creditos": 4, "prioridad": "media", "categoria": "enfermeria"},
+        {"nombre": "Electivo General 3", "creditos": 3, "prioridad": "baja", "categoria": "electivo"},
+        {"nombre": "Electivo General 4", "creditos": 3, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "05",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "English Course 2", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Laboratorio de Liderazgo e Innovación Avanzado", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Epidemiología", "creditos": 3, "prioridad": "alta", "categoria": "salud_publica"},
+        {"nombre": "Legislación en Salud", "creditos": 2, "prioridad": "alta", "categoria": "etica"},
+        {"nombre": "Crecimiento y Desarrollo del Niño y del Adolescente", "creditos": 4, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería Familiar y Comunitaria", "creditos": 4, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Proceso de Atención de Enfermería", "creditos": 4, "prioridad": "muy_alta", "categoria": "enfermeria"}
+      ]
+    },
+    {
+      "numero": "06",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "Investigación Académica", "creditos": 3, "prioridad": "media", "categoria": "investigacion"},
+        {"nombre": "English Course 3", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Funciones esenciales de la Salud Pública", "creditos": 3, "prioridad": "alta", "categoria": "salud_publica"},
+        {"nombre": "Ética y Deontología en Enfermería", "creditos": 2, "prioridad": "alta", "categoria": "etica"},
+        {"nombre": "Enfermería de Cuidado del Neonato", "creditos": 6, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería Comunitaria 1", "creditos": 3, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería en Salud Mental y Psiquiatría", "creditos": 3, "prioridad": "alta", "categoria": "salud_mental"}
+      ]
+    },
+    {
+      "numero": "07",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "English Course 4", "creditos": 3, "prioridad": "baja", "categoria": "transversal"},
+        {"nombre": "Taller de Investigación en Salud 1", "creditos": 3, "prioridad": "media", "categoria": "investigacion"},
+        {"nombre": "Enfermería Comunitaria 2", "creditos": 4, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería en Cuidados Críticos", "creditos": 6, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería en el Cuidado Pediátrico", "creditos": 6, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Electivo General 5", "creditos": 1, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "08",
+      "creditos": 23,
+      "cursos": [
+        {"nombre": "Taller de Investigación en Salud 2", "creditos": 3, "prioridad": "media", "categoria": "investigacion"},
+        {"nombre": "Enfermería en el Cuidado del Adulto Mayor", "creditos": 4, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Enfermería Escolar", "creditos": 3, "prioridad": "alta", "categoria": "enfermeria"},
+        {"nombre": "Gestión y Administración de los Servicios de Salud", "creditos": 4, "prioridad": "media", "categoria": "gestion"},
+        {"nombre": "Enfermería en Emergencia y Desastres", "creditos": 6, "prioridad": "muy_alta", "categoria": "enfermeria"},
+        {"nombre": "Electivo Transversal 1", "creditos": 3, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "09",
+      "creditos": 25,
+      "cursos": [
+        {"nombre": "Internado Comunitario", "creditos": 22, "prioridad": "muy_alta", "categoria": "practica"},
+        {"nombre": "Electivo Transversal 2", "creditos": 3, "prioridad": "baja", "categoria": "electivo"}
+      ]
+    },
+    {
+      "numero": "10",
+      "creditos": 22,
+      "cursos": [
+        {"nombre": "Internado Intrahospitalario", "creditos": 22, "prioridad": "muy_alta", "categoria": "practica"},
+        {"nombre": "Taller de Investigación en Enfermería", "creditos": 3, "prioridad": "media", "categoria": "investigacion"}
+      ]
+    }
+  ]
+}

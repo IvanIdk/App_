@@ -1,0 +1,57 @@
+{
+  "_comentarios": {
+    "bienvenida_manana": "Se muestra al abrir la app antes de las 12:00. Usa {nombre} para insertar el nombre.",
+    "bienvenida_tarde": "Se muestra al abrir la app entre 12:00 y 18:00.",
+    "bienvenida_noche": "Se muestra al abrir la app después de las 18:00.",
+    "antes_quiz": "Pantalla previa a iniciar un quiz o simulacro.",
+    "despues_aprobado_70": "Resultado >= 70% — acompaña animación de confeti suave.",
+    "despues_aprobado_100": "Resultado 100% — mensaje especial tuyo con animación intensa.",
+    "despues_fallido": "Resultado < 70% — tono de ánimo, sin castigo.",
+    "racha_dias": "Clave = número de días seguidos estudiando. Valor = mensaje.",
+    "personalizados": "Tus mensajes exclusivos; se mezclan aleatoriamente en distintos momentos."
+  },
+  "bienvenida_manana": [
+    "Buenos días, {nombre}. Hoy también sumas a tu futuro como enfermera.",
+    "Buenos días, {nombre}. Cada repaso te acerca a cuidar mejor.",
+    "Buenos días, {nombre}. Tu dedicación de hoy importa."
+  ],
+  "bienvenida_tarde": [
+    "Buenas tardes, {nombre}. ¿Lista para repasar un poco?",
+    "Buenas tardes, {nombre}. Un quiz corto puede marcar la diferencia."
+  ],
+  "bienvenida_noche": [
+    "Buenas noches, {nombre}. Un repaso ligero y descansas.",
+    "Buenas noches, {nombre}. Cierra el día habiendo aprendido algo."
+  ],
+  "antes_quiz": [
+    "Confía en lo que repasaste. Respira y comienza.",
+    "Cada pregunta es práctica, no un juicio. ¡Tú puedes!",
+    "Lee con calma. Lo que estudiaste está en ti."
+  ],
+  "despues_aprobado_70": [
+    "¡Muy bien, {nombre}! Sigue así, vas por buen camino.",
+    "¡Excelente trabajo! Tu esfuerzo se nota.",
+    "¡Aprobaste! Mañana repasamos lo que faltó."
+  ],
+  "despues_aprobado_100": [
+    "¡Perfecta, {nombre}! Sabía que podías lograrlo.",
+    "¡100%! Eres increíble, sigue brillando.",
+    "¡Impecable! Tu futuro paciente te lo agradecerá."
+  ],
+  "despues_fallido": [
+    "Equivocarse es parte de aprender. Mañana lo repasamos juntos.",
+    "No te desanimes. Cada error te muestra qué reforzar.",
+    "Hoy no fue tu mejor día, pero mañana puede serlo."
+  ],
+  "racha_dias": {
+    "3": "¡3 días seguidos estudiando! Tu constancia inspira.",
+    "7": "¡Una semana completa! Eres una estudiante comprometida.",
+    "14": "¡14 días de racha! Eso es disciplina de enfermera."
+  },
+  "personalizados": [
+    "Estoy orgulloso de ti, sigue así.",
+    "Sé que Farmacología es dura, pero tú eres más fuerte.",
+    "Cuando dudes, recuerda por qué empezaste esta carrera.",
+    "Cada hora de estudio es un paso hacia salvar vidas."
+  ]
+}
